@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "phase-walk",
+  "version": "${version}",
+  "name": "Phase Walk",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.phasewalk.PhaseWalk"
+    ],
+    "client": [
+      "com.phasewalk.client.PhaseWalkClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "phase-walk.mixins.json"
+  ]
+}
